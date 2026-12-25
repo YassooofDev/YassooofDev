@@ -2,7 +2,7 @@
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" />
 
-Hey, I'm Yassoof 👋
+Hey, I'm Yassooof 👋
 
 Software & Web Developer
 
